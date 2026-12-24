@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+    margin:0%;
+    padding:0%;
+}
+
+
+body , html{
+     height:100%;
+     width:100%;
+     background-color: hsla(0, 0%, 100%, 0.75);
+     display:flex;
+     justify-content:center;
+     align-items:center;
+}
+
+
+
+.container{  
+    height:60%;
+    width:50%;
+    display:flex;
+    flex-direction:row;
+    background-color:hsl(179, 100%, 13%);
+}
+
+
+
+.sedans{
+    height:100%;
+    width:33.3%;
+    background-color:hsl(31, 77%, 52%);
+}
+
+
+.suvs{
+    height:100%;
+    width:33.3%;
+    background-color:hsl(184, 100%, 22%);
+}
+
+
+.luxury{
+    height:100%;
+    width:33.3%;
+    background-color:hsl(179, 100%, 13%);
+}
+
+
+
+p{
+    font-family:"Lexend Deca", sans-serif;
+    font-weight:400;
+    padding-left:15px;
+}
+
+
+
+.learn-more{
+    height:40px;
+    width:150px;
+    background-color:hsl(0, 0%, 95%);
+    border-radius:90px;
+    text-align:center;
+    padding:10px;
+    margin:10px;
+    transform:translateX(-20%);
+}
+
+
+.sedans .learn-more{
+    color:hsl(31, 77%, 52%);
+}
+
+
+.suvs .learn-more{
+    color:hsl(184, 100%, 22%);
+}
+
+
+.luxury .learn-more{
+    color:hsl(179, 100%, 13%);
+}
+
+
+
+/* image containers */
+
+.suvs-logo,
+.sedans-logo,
+.luxary-logo{
+
+    width:10%;
+    height:10%;
+    transform:translateX(-50px);
+
+    position:relative;
+}
+
+
+
+.suvs-logo img,
+.sedans-logo img,
+.luxary-logo img{
+
+    width:100%;
+    height:100%;
+}
+
+
+
+/* now before and after work */
+
+
+.sedans-logo::before , .suvs-logo::before , .luxary-logo::before{
+
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 25px;
+    background-color: hsl(184, 100%, 10%);
+    top: 1px;
+    border-radius: 50px;
+    left: -21px;
+    z-index: 1;
+    opacity: 0.5;
+}
+
+
+
+.title{
+
+    transform:translateX(-50px);
+
+    font-family:"Big Shoulders Display", sans-serif;
+
+    font-weight:700;
+
+    font-size:40px;
+
+    text-transform:uppercase;
+}
+
+
+
+.title , p{
+
+    color:hsl(0, 0%, 95%);
+
+    margin:10px;
+}
+
+
+
+.suvs , .sedans , .luxury{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+}
