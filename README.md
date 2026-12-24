@@ -4,6 +4,12 @@ A place for my early frontend experiments, HTML & CSS practice, and [Frontend Me
 
 This is where I started turning designs into actual webpages, learning how layouts work, and discovering that CSS can sometimes have a mind of its own. 😅
 
+## 👨‍💻 Frontend Mentor
+
+I use Frontend Mentor to practice building real-world interfaces and improve my frontend development skills.
+
+🔗 **[Visit my Frontend Mentor Profile](https://www.frontendmentor.io/profile/Mohmmad001)**
+
 ## 🚀 What's Inside?
 
 A collection of small frontend projects, including:
