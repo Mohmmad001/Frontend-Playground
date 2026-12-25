@@ -6,7 +6,7 @@ The project focuses on creating a clean profile card with personal information a
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/social-link/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground//social-link/)**
 
 ## 📸 Preview
 
