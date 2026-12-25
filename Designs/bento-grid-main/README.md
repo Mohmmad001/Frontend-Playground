@@ -6,7 +6,7 @@ The goal was to recreate the provided design using HTML and CSS while practicing
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/bento-grid-main/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/bento-grid-main/)**
 
 ## 📸 Preview
 
