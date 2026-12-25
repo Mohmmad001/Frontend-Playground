@@ -6,7 +6,7 @@ This project focuses on presenting a recipe in an organized and easy-to-read lay
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/recipe-page/)**
 
 ## 📸 Preview
 
