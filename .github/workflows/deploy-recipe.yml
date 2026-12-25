@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - 'recpie-page/**'
+      - 'recipe-page/**'
       - '.github/workflows/deploy-recipe.yml'
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
       - name: Upload Recipe Page
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './recpie-page'
+          path: './recipe-page'
 
       - name: Deploy
         id: deployment
