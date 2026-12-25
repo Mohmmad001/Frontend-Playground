@@ -6,7 +6,7 @@ This project focuses on creating a clean card layout with three different vehicl
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/3-column-preview/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/3-column-preview/)**
 
 ## 📸 Preview
 
