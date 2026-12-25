@@ -32,7 +32,6 @@ jobs:
       - name: Prepare Projects
         run: |
           mkdir -p public
-
           cp -r Designs/recipe-page public/recipe-page
           cp -r Designs/3-column-preview public/3-column-preview
           cp -r Designs/bento-grid-main public/bento-grid-main
