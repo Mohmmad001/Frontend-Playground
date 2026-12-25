@@ -6,7 +6,7 @@ This project focuses on displaying performance scores across different categorie
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/result-summary/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/result-summary/)**
 
 ## 📸 Preview
 
