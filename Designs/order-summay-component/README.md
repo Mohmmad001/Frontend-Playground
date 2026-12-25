@@ -6,7 +6,7 @@ This project focuses on creating a compact UI component while practicing HTML st
 
 ## 🌐 Live Demo
 
-🔗 **[View the Live Project](https://mohmmad001.github.io/order-summary-componenet/)**
+🔗 **[View the Live Project](https://mohmmad001.github.io/Frontend-Playground/order-summay-component/)**
 
 ## 📸 Preview
 
