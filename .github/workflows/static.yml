@@ -1,0 +1,39 @@
+
+name: Deploy Recipe Page
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'recpie-page/**'
+      - '.github/workflows/deploy-recipe.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Recipe Page
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: './recpie-page'
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
