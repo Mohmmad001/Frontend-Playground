@@ -1,12 +1,12 @@
 
-name: Deploy Recipe Page
+name: Deploy Frontend Playground Projects
 
 on:
   push:
     branches:
       - main
     paths:
-      - 'recpie-page/**'
+      - 'Designs/**'
       - '.github/workflows/deploy-recipe.yml'
 
 permissions:
@@ -29,10 +29,20 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Recipe Page
+      - name: Prepare Projects
+        run: |
+          mkdir -p public
+          cp -r Designs/recipe-page public/recipe-page
+          cp -r Designs/3-column-preview public/3-column-preview
+          cp -r Designs/bento-grid-main public/bento-grid-main
+          cp -r Designs/order-summay-component public/order-summay-component
+          cp -r Designs/result-summary public/result-summary
+          cp -r Designs/social-link public/social-link
+
+      - name: Upload Projects
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './recpie-page'
+          path: './public'
 
       - name: Deploy
         id: deployment
